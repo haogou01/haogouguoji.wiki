@@ -1,1 +1,1 @@
-Welcome to the haogouguoji wiki!
+what
